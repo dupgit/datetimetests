@@ -17,7 +17,7 @@ Fails with the error: `strptime parsing failed: parsing locale 12-hour clock tim
 The format `'%m/%d/%Y %r %:z'` can be replaced with `'%m/%d/%Y %I:%M:%S %p %:z'`
 which is understood by both jiff and chrono
 
-## Usage :
+## Proposed solution 
 
-* `RUST_LOG=debug cargo r --release`
-* `RUST_LOG=trace cargo r --release`
+Removing all abbreviated time zones from the string to be parsed is one
+way to parse the string with `strptime()`.
