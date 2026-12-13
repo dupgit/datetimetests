@@ -4,7 +4,7 @@ use jiff::civil::DateTime;
 use std::fmt::Display;
 use tracing::{debug, trace};
 
-const ABBRV_TZ: [&str; 202] = [
+const ABBRV_TZ: [&str; 200] = [
     "ABT",
     "ACDT",
     "ACST",
@@ -38,7 +38,6 @@ const ABBRV_TZ: [&str; 202] = [
     "BTT",
     "CAT",
     "CCT",
-    "CDT",
     "CDT",
     "CEST",
     "CET",
@@ -140,7 +139,6 @@ const ABBRV_TZ: [&str; 202] = [
     "NZST",
     "OMST",
     "ORAT",
-    "PCT",
     "PCT",
     "PDT",
     "PET",
