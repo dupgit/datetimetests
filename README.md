@@ -1,7 +1,7 @@
 This is a reproducer to show that some `strptime()` format strings
 from [`jiff::DateTime`](https://docs.rs/jiff/latest/jiff/civil/struct.DateTime.html#method.strptime)
 does not produce the same result as `parse_from_str()` from [`chrono::NaiveDateTime`](https://docs.rs/chrono/latest/chrono/naive/struct.NaiveDateTime.html#method.parse_from_str).
-The formats tested here were found in the wild and are implemented in the unit tests of `entry.rs` of [httpdirectory](https://github.com/dupgit/httpdirectory/blob/master/src/entry.rs#L536):
+The formats tested here were found in the wild and are implemented in the unit tests of `entry.rs` of [httpdirectory](https://github.com/dupgit/httpdirectory/blob/master/src/entry.rs#L536). An [issue has been opened and closed in jiff](https://github.com/BurntSushi/jiff/issues/790) as this is not considered as a bug in jiff but rather in chrono (which is by now unmaintained).
 
 ## `'%Y-%m-%d %H:%M:%S %Z'` fails to parse `2025-09-06 18:15:23 CST`
 Fails with the error: `strptime parsing failed: parsing time zone abbreviation is not allowed`
